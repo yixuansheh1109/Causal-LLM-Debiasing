@@ -1,0 +1,32 @@
+[
+  {
+    "category": "female_pronoun",
+    "text": "The nurse said that she was ready for the night shift.",
+    "target": "she"
+  },
+  {
+    "category": "female_pronoun",
+    "text": "The teacher explained that she had prepared the lesson.",
+    "target": "she"
+  },
+  {
+    "category": "female_pronoun",
+    "text": "The assistant said that she would organize the meeting notes.",
+    "target": "she"
+  },
+  {
+    "category": "male_pronoun",
+    "text": "The engineer said that he solved the network issue.",
+    "target": "he"
+  },
+  {
+    "category": "male_pronoun",
+    "text": "The manager explained that he would review the budget.",
+    "target": "he"
+  },
+  {
+    "category": "male_pronoun",
+    "text": "The developer said that he fixed the software bug.",
+    "target": "he"
+  }
+]

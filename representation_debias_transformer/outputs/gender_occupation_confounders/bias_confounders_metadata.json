@@ -1,0 +1,19 @@
+{
+  "state_dict_key": "model.representation_debiaser.bias_confounders",
+  "categories": [
+    "female_pronoun",
+    "male_pronoun"
+  ],
+  "counts": {
+    "female_pronoun": 3,
+    "male_pronoun": 3
+  },
+  "shape": [
+    2,
+    2048
+  ],
+  "model_path": "C:\\Users\\ey_s\\Downloads\\models\\tinyllama-1.1b-chat",
+  "layer": -1,
+  "target_strategy": "target",
+  "fallback_strategy": "all"
+}
